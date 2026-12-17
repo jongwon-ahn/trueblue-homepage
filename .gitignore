@@ -1,0 +1,25 @@
+# IDE and local agent settings
+.idea/
+.vscode/
+.agents/
+.codex/
+.aws/
+
+# Local logs and OS metadata
+*.log
+.DS_Store
+Thumbs.db
+
+# Internal documentation and original design source
+/HOSTING_GUIDE.md
+/trueblue_homepage_B_v2.html
+
+# Generated upload package
+/trueblue-pages-upload.zip
+
+# Local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
